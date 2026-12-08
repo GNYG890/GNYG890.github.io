@@ -1,0 +1,18 @@
+---
+---
+
+@use 'main
+{%- if jekyll.environment == 'production' -%}
+  .bundle
+{%- endif -%}
+';
+
+/* 사이드바 부제(tagline) 높이 제한 해제 및 메뉴 간격 확보 */
+#sidebar .site-subtitle {
+  max-height: none;
+  line-height: 1.5;
+}
+
+#sidebar .profile-wrapper {
+  margin-bottom: 2rem;
+}
